@@ -9,6 +9,7 @@ Apresentação digital do ManageCloud ERP, com informações sobre os módulos, 
 | Recurso | Link |
 |---|---|
 | **Site publicado** | [Abrir ManageCloud](https://coelholegal64.github.io/Manage-Cloud/) |
+| **Projeto no GitHub** | [Ver repositório e código-fonte](https://github.com/coelholegal64/Manage-Cloud) |
 | **Site oficial** | [managecloud.com.br](https://managecloud.com.br/) |
 | **Apresentação do projeto** | [Ver apresentação em PDF](documentacao/Apresentacao-ManageCloud.pdf) |
 

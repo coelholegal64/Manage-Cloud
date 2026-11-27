@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tecnologia e arquitetura — ManageCloud ERP</title>
+<meta name="description" content="Arquitetura em nuvem de alta disponibilidade com nginx, Tomcat, Redis e MariaDB, atualização sem parada e auditoria completa.">
+<meta name="theme-color" content="#0D2F79">
+<link rel="icon" href="imagens/logo-icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<script src="js/cabecalho.js"></script>
+
+<main id="conteudo">
+
+  <section class="secao--escura arquitetura" aria-labelledby="arq-titulo">
+    <div class="container" style="display:flex;flex-direction:column">
+      <a class="btn btn--contorno btn--pequeno voltar" href="index.html#evolucao" data-voltar><i class="icone fa-solid fa-arrow-left" aria-hidden="true"></i>Voltar</a>
+      <header class="cabecalho">
+        <p class="sobretitulo">Tecnologia</p>
+        <h1 class="titulo" id="arq-titulo">Arquitetura em nuvem de alta disponibilidade</h1>
+        <p class="subtitulo">O sistema continua no ar mesmo durante as atualizações.</p>
+      </header>
+      <div class="diagrama" role="img" aria-label="Usuários acessam o nginx, que distribui para Tomcat 1 e Tomcat 2 com sessão compartilhada no Redis; os servidores usam o banco MariaDB e as integrações com SEFAZ, bancos, IA e marketplace.">
+        <ul class="diagrama__coluna">
+          <li class="no">
+            <i class="icone fa-solid fa-users" aria-hidden="true"></i>
+            <div><strong>Usuários</strong><span>navegador e app</span></div>
+          </li>
+        </ul>
+        <span class="diagrama__seta" aria-hidden="true"><i class="icone fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <ul class="diagrama__coluna">
+          <li class="no">
+            <i class="icone fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <div><strong>nginx</strong><span>balanceador</span></div>
+          </li>
+        </ul>
+        <span class="diagrama__seta" aria-hidden="true"><i class="icone fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <ul class="diagrama__coluna">
+          <li class="no no--destaque">
+            <i class="icone fa-solid fa-server" aria-hidden="true"></i>
+            <div><strong>Tomcat 1</strong><span>app + rotinas automáticas</span></div>
+          </li>
+          <li class="no">
+            <i class="icone fa-solid fa-rotate-right" aria-hidden="true"></i>
+            <div><strong>Redis</strong><span>sessão compartilhada</span></div>
+          </li>
+          <li class="no no--destaque">
+            <i class="icone fa-solid fa-server" aria-hidden="true"></i>
+            <div><strong>Tomcat 2</strong><span>app</span></div>
+          </li>
+        </ul>
+        <span class="diagrama__seta" aria-hidden="true"><i class="icone fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <ul class="diagrama__coluna">
+          <li class="no">
+            <i class="icone fa-solid fa-database" aria-hidden="true"></i>
+            <div><strong>MariaDB</strong><span>banco de dados</span></div>
+          </li>
+          <li class="no">
+            <i class="icone fa-solid fa-plug" aria-hidden="true"></i>
+            <div><strong>Integrações</strong><span>SEFAZ, bancos, IA, marketplace</span></div>
+          </li>
+        </ul>
+      </div>
+      <p class="aviso"><i class="icone fa-solid fa-rotate-right" aria-hidden="true"></i>Atualização sem parada: um servidor é atualizado enquanto o outro atende, e o usuário não perde a sessão.</p>
+      <div class="stack">
+        <span class="rotulo">Tecnologias de mercado, sempre atualizadas</span>
+        <ul class="etiquetas">
+          <li class="etiqueta">Java 21</li>
+          <li class="etiqueta">Jakarta EE 10</li>
+          <li class="etiqueta">PrimeFaces 15</li>
+          <li class="etiqueta">Hibernate 7.4</li>
+          <li class="etiqueta">MariaDB</li>
+          <li class="etiqueta">Tomcat + Redis</li>
+          <li class="etiqueta">JasperReports 7</li>
+          <li class="etiqueta">Apache POI</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="seguranca" aria-labelledby="seg-t">
+    <div class="container">
+      <header class="cabecalho">
+        <p class="sobretitulo">Segurança e confiabilidade</p>
+        <h2 class="titulo" id="seg-t">Cada alteração importante fica registrada</h2>
+      </header>
+      <div class="grade grade--3">
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-regular fa-file-lines" aria-hidden="true"></i></div>
+          <h3>Auditoria completa</h3>
+          <p>147 tabelas com histórico de alterações: quem mudou, o quê e quando.</p>
+        </article>
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-solid fa-lock" aria-hidden="true"></i></div>
+          <h3>Controle de acesso</h3>
+          <p>Permissões por usuário e grupo; API protegida por token JWT e limite de requisições.</p>
+        </article>
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-regular fa-clock" aria-hidden="true"></i></div>
+          <h3>Rotinas automáticas</h3>
+          <p>Notas da SEFAZ, avisos por e-mail, vencimento de certificado e resumo de IA.</p>
+        </article>
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-solid fa-flask" aria-hidden="true"></i></div>
+          <h3>Testes automatizados</h3>
+          <p>190 testes automatizados validam regras críticas a cada versão.</p>
+        </article>
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-solid fa-database" aria-hidden="true"></i></div>
+          <h3>Backup do banco</h3>
+          <p>Backup automático com retenção, restauração documentada e monitoramento.</p>
+        </article>
+        <article class="card">
+          <div class="icone-caixa"><i class="icone fa-solid fa-server" aria-hidden="true"></i></div>
+          <h3>Alta disponibilidade</h3>
+          <p>Dois servidores com sessão compartilhada e atualização sem parada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--chamada" aria-labelledby="cta-titulo">
+    <div class="container">
+      <div class="cta revelar">
+        <div>
+          <h2 id="cta-titulo">Tecnologia sólida para sua empresa crescer</h2>
+          <p>Integrado à SEFAZ, aos bancos, ao e-commerce e à inteligência artificial. Pronto para usar na nuvem.</p>
+          <div class="hero__ctas"><a class="btn btn--claro" href="contato.html">Solicitar demonstração</a><a class="btn btn--contorno" href="https://wa.me/5511976426400">Falar com um especialista</a></div>
+        </div>
+        <div class="cta__lista">
+          <p class="rotulo" style="color:var(--azul-secundario)">Na demonstração você vê</p>
+          <ul style="display:grid;gap:14px">
+            <li><i class="icone fa-solid fa-check" aria-hidden="true"></i>Relatórios com IA usando dados reais</li>
+            <li><i class="icone fa-solid fa-check" aria-hidden="true"></i>Emissão de NF-e, CT-e e MDF-e</li>
+            <li><i class="icone fa-solid fa-check" aria-hidden="true"></i>Boletos e remessa CNAB com os bancos</li>
+            <li><i class="icone fa-solid fa-check" aria-hidden="true"></i>Os módulos do seu segmento</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/rodape.js"></script>
+<noscript>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__base">
+        <p>© ManageCloud · contato@managecloud.com.br · (11) 9 7642-6400</p>
+      </div>
+    </div>
+  </footer>
+</noscript>
+
+<a class="whats-flutuante" href="https://wa.me/5511976426400" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp" title="Fale conosco pelo WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<a class="voltar-topo" href="#conteudo" aria-label="Voltar ao topo" title="Voltar ao topo"><i class="icone fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Tela ampliada">
+  <button type="button" aria-label="Fechar"><i class="icone fa-solid fa-xmark" aria-hidden="true"></i></button>
+  <img src="" alt="">
+</div>
+
+<script src="js/main.js" defer></script>
+<script src="js/botao-tema.js" defer></script>
+</body>
+</html>

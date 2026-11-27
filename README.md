@@ -1,8 +1,25 @@
 # ManageCloud
 
-## Projeto Integrador FATEC
+**Site institucional · Projeto de Extensão · FATEC DSM**
 
-### Integrantes do grupo
+Apresentação digital do ManageCloud ERP, com informações sobre os módulos, recursos de inteligência artificial, integrações e canais de contato.
+
+## Acesse
+
+| Recurso | Link |
+|---|---|
+| **Site publicado** | [Abrir ManageCloud](https://coelholegal64.github.io/Manage-Cloud/) |
+| **Site oficial** | [managecloud.com.br](https://managecloud.com.br/) |
+| **Apresentação do projeto** | [Ver apresentação em PDF](documentacao/Apresentacao-ManageCloud.pdf) |
+
+## O projeto
+
+O site foi desenvolvido para apresentar a versão atual do ManageCloud ERP de forma clara e responsiva. O conteúdo reúne páginas institucionais e páginas dedicadas aos módulos do sistema, telas reais, informações sobre integrações e recursos de contato e solicitação de demonstração.
+
+**Tecnologias:** HTML5, CSS3 e JavaScript.
+
+## Integrantes
+
 - Ryan Esteche
 - Gabriel Willian
 - Adelson Vicente
@@ -11,24 +28,20 @@
 - Jailson Junior
 - Guilherme Soares
 
-## Sobre o projeto
-ManageCloud é um projeto acadêmico de apresentação de uma solução de gestão empresarial. O site reúne páginas sobre seus módulos e funcionalidades, incluindo cadastro, compras, comercial, faturamento, CRM, financeiro, estoque, relatórios, inteligência artificial, projetos, contabilidade, fiscal, recursos humanos, assistência técnica, condomínio e e-commerce.
+## Organização do repositório
 
-## Tecnologias
-- HTML
-- CSS
-- JavaScript
+```text
+Manage-Cloud/
+├── site/           # Site completo: páginas HTML, CSS, JavaScript e imagens
+├── documentacao/   # Apresentação em PDF e arquivo original compactado
+├── .github/        # Configuração de publicação automática
+└── README.md       # Apresentação do projeto e links
+```
 
-## Links do projeto
-- **GitHub Pages:** https://coelholegal64.github.io/Manage-Cloud/
-- **Site:** https://managecloud.com.br/
-- **Repositório GitHub:** https://github.com/coelholegal64/Manage-Cloud
-- **Apresentação:** [Abrir apresentação em PDF](./documentacao/Apresentacao-ManageCloud.pdf)
+## Publicação
 
-## Organização dos arquivos
-- index.html: página inicial.
-- Páginas HTML: páginas dos módulos e seções do site.
-- css/: folhas de estilo.
-- js/: scripts JavaScript.
-- imagens/: logos e capturas de tela do sistema.
-- documentacao/: apresentação e arquivo compactado original do site.
+O GitHub Actions publica automaticamente o conteúdo de `site/` no GitHub Pages sempre que há alterações na branch `Main`.
+
+---
+
+*Projeto acadêmico desenvolvido no âmbito da FATEC DSM.*

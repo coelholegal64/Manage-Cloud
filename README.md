@@ -23,11 +23,12 @@ ManageCloud é um projeto acadêmico de apresentação de uma solução de gest�
 - **GitHub Pages:** https://coelholegal64.github.io/Manage-Cloud/
 - **Site:** https://managecloud.com.br/
 - **Repositório GitHub:** https://github.com/coelholegal64/Manage-Cloud
-- **Apresentação:** [ManageCloud_Apresentacao_Extensao_Final.pdf](./ManageCloud_Apresentacao_Extensao_Final.pdf)
+- **Apresentação:** [Abrir apresentação em PDF](./documentacao/Apresentacao-ManageCloud.pdf)
 
 ## Organização dos arquivos
-- `index.html`: página inicial.
-- `*.html`: páginas dos módulos e seções do site.
-- `css/`: folhas de estilo.
-- `js/`: scripts JavaScript.
-- `imagens/`: logos, imagens e capturas de tela do sistema.
+- index.html: página inicial.
+- Páginas HTML: páginas dos módulos e seções do site.
+- css/: folhas de estilo.
+- js/: scripts JavaScript.
+- imagens/: logos e capturas de tela do sistema.
+- documentacao/: apresentação e arquivo compactado original do site.
